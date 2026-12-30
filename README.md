@@ -12,7 +12,12 @@ npm install
 ```
 
 3. Clonar el archivo `.env.template` y renombrarlo a `.env`
-4. Cambiar las variables de entorno
+4. Cambiar las variables de entorno. Agregar `JWT_SECRET`, la clave que firma las sesiones: la aplicación no arranca si falta. Para generarla:
+
+```bash
+openssl rand -base64 48
+```
+
 5. Levantar la base de datos
 
 ```bash
